@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Wave</title>
+    <!-- Link Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Link -->
+    <script
+      src="https://kit.fontawesome.com/40fc70c36d.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Link Tailwind Css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="font-inter">
+    <header
+      class="p-5 lg:px-28 lg:py-6 xl:px-60 xl:py-8 text-white bg-[rgba(26,11,46,1)]"
+    >
+      <nav class="flex justify-between items-center">
+        <h1 class="text-3xl lg:text-5xl font-extrabold">
+          Tech<span
+            class="bg-[linear-gradient(47deg,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))] text-transparent bg-clip-text rgba(0, 0, 0, 1) rgba(255, 255, 255, 1)"
+            >Wave</span
+          >
+        </h1>
+        <ul
+          class="hidden lg:flex gap-8 justify-center items-center font-medium"
+        >
+          <li>
+            <a
+              class="transition-colors duration-300 hover:text-pink-500"
+              href="#about"
+              >About</a
+            >
+          </li>
+          <li>
+            <a
+              class="transition-colors duration-300 hover:text-pink-500"
+              href="#episode"
+              >Episode</a
+            >
+          </li>
+          <li>
+            <a
+              class="transition-colors duration-300 hover:text-pink-500"
+              href="#host"
+            >
+              Host
+            </a>
+          </li>
+        </ul>
+        <button
+          class="hidden hover:bg-white lg:flex justify-center items-center gap-1 text-base cursor-pointer font-semibold rounded-full px-4 py-3 bg-[linear-gradient(47deg,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))]"
+        >
+          Subscribe <span> <i class="fa-solid fa-arrow-right"></i></span>
+        </button>
+        <button class="text-2xl lg:hidden">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section
+        class="bg-[url(./assets/hero-bg.png)] bg-cover h-100 md:h-120 lg:h-140 xl:h-200 bg-center md:bg-top flex text-white flex-col justify-center items-center gap-3"
+      >
+        <div
+          class="bg-[url(./assets/hero-circle.png)] w-48 h-48 md:h-52 md:w-52 lg:h-64 lg:w-64 xl:w-100 xl:h-100 bg-center bg-cover rounded-full flex justify-center items-center p-16 lg:p-20 relative"
+        >
+          <p
+            class="absolute xl:text-2xl py-2 px-4 rounded-full bg-green-300 xl:top-2 xl:right-14 text-black uppercase top-0 right-0 text-base lg:right-8"
+          >
+            New
+          </p>
+          <img class="" src="./assets/microphone.png" alt="microphone img" />
+        </div>
+        <div
+          class="flex flex-col items-center max-w-sm lg:max-w-full text-center gap-2 lg:gap-4"
+        >
+          <h2
+            class="font-extrabold text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
+            
+          >
+            TechWave
+          </h2>
+          <p class="">
+            Your daily dose of tech insights, productivity hacks, and personal
+            growth
+          </p>
+          <div class="flex gap-4">
+       <button
+  class="bg-[linear-gradient(47deg,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))]
+         py-3 px-4 rounded-full font-semibold
+         transition-all duration-500
+         hover:shadow-[0_0_30px_rgba(251,9,180,0.6)]
+         hover:scale-105 group text-xs md:text-base"
+>
+  <span class="inline-block transition-transform duration-300 group-hover:translate-x-1">
+    <i class="fa-brands fa-spotify"></i>
+  </span>
+  Listen On Spotify
+            <button
+                class="py-3 px-6 rounded-full border-green-500 border-2 text-green-500
+         flex gap-4 font-semibold
+         transition-all duration-300
+         hover:bg-green-500 hover:text-black hover:scale-105 text-xs md:text-base"
+            >
+              <span><i class="fa-regular fa-envelope"></i></span> Subscribe
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-[rgba(26,11,46,1)] text-white flex justify-center items-center flex-col gap-12 py-20"
+      >
+        <div
+          class="podcast-content-section max-w-4xl items-center text-center px-3"
+        >
+          <h3 class="text-4xl lg:text-5xl xl:text-6xl font-bold mb-3">
+            About the Podcast
+          </h3>
+          <p class="mb-8 mt-6 leading-8">
+            TechWave is your go-to podcast for staying ahead in the fast-paced
+            world of technology. <br />We break down complex topics into
+            digestible insights, explore productivity strategies that actually
+            work, and share stories of personal growth from industry leaders.
+          </p>
+          <p>
+            Join thousands of young professionals and tech enthusiasts who start
+            their day with TechWave.
+          </p>
+        </div>
+        <hr class="text-gray-800 my-6 lg:my-12 w-11/12 lg:w-9/12" />
+    <div
+  class="podcast-card-section grid grid-cols-2 gap-8
+         lg:flex lg:justify-between
+         w-full xl:px-60 lg:px-20
+         animate-[fadeUp_0.8s_ease-out_forwards]"
+>
+
+       <div
+  class="card text-center
+         transition-all duration-500
+         hover:-translate-y-2 hover:scale-105"
+>
+<p
+  class="font-extrabold text-green-400
+         text-4xl lg:text-5xl mb-3
+         transition-all duration-300
+         group-hover:text-green-300"
+>
+
+              150K+
+            </p>
+            <p>Monthly Listeners</p>
+          </div>
+   <div
+  class="card text-center
+         transition-all duration-500
+         hover:-translate-y-2 hover:scale-105"
+>
+
+<p
+  class="font-extrabold text-green-400
+         text-4xl lg:text-5xl mb-3
+         transition-all duration-300
+         group-hover:text-green-300"
+>
+
+              200+
+            </p>
+            <p>Episodes Published</p>
+          </div>
+  <div
+  class="card text-center
+         transition-all duration-500
+         hover:-translate-y-2 hover:scale-105"
+>
+<p
+  class="font-extrabold text-green-400
+         text-4xl lg:text-5xl mb-3
+         transition-all duration-300
+         group-hover:text-green-300"
+>
+
+              4.9★
+            </p>
+            <p>Average Rating</p>
+          </div>
+<div
+  class="card text-center
+         transition-all duration-500
+         hover:-translate-y-2 hover:scale-105"
+>
+
+<p
+  class="font-extrabold text-green-400
+         text-4xl lg:text-5xl mb-3
+         transition-all duration-300
+         group-hover:text-green-300"
+>
+
+              50+
+            </p>
+            <p>Industry Experts</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-[rgba(35,14,61,1)] py-10 lg:py-20 xl:py-32 text-white text-center lg:px-20 xl:px-60 px-6"
+      >
+        <h3 class="font-bold text-2xl md:text-4xl lg:text-5xl mb-10 lg:mb-12">
+          Why Choose TechWave
+        </h3>
+        <div
+          class="container lg:grid lg:grid-cols-5 lg:grid-rows-3 lg:gap-4 flex flex-col gap-8 md:px-10 lg:px-0"
+        >
+          <article
+            class="xl:px-8 flex flex-col items-start row-span-2 col-span-2 bg-[#351165] rounded-4xl px-4 py-6 gap-4 lg:justify-center"
+          >
+            <img src="./assets/headphone.png" alt="headphone" />
+
+            <h6 class="font-semibold text-xl md:text-2xl">Premium Audio Quality</h6>
+            <p class="text-left">
+              Experience crystal-clear sound with professional-grade recording
+              equipment and expert audio engineering. Every episode is mastered
+              for optimal listening across all devices and platforms.
+            </p>
+          </article>
+
+          <article
+            class="flex flex-col items-start col-span-3 bg-[#351165] rounded-4xl px-4 xl:px-8 py-6 gap-4 lg:justify-center"
+          >
+            <img src="./assets/device.png" alt="headphone" />
+
+            <h6 class="font-semibold text-xl md:text-2xl">Mobile Friendly</h6>
+            <p class="text-left">
+              Listen on the go with seamless mobile experience and offline
+              downloads.
+            </p>
+          </article>
+
+          <article
+            class="xl:px-8 flex flex-col items-start col-span-3 bg-[#351165] rounded-4xl px-4 py-6 gap-4 lg:justify-center"
+          >
+            <img src="./assets/location.png" alt="location" />
+
+            <h6 class="font-semibold text-xl md:text-2xl">Global Community</h6>
+            <p class="text-left">
+              Connect with tech enthusiasts from over 120 countries worldwide.
+            </p>
+          </article>
+
+          <article
+            class="xl:px-8 flex flex-col items-start col-span-3 bg-[#351165] rounded-4xl px-4 py-6 gap-4 lg:justify-center"
+          >
+            <img width="55px" src="./assets/image.png" alt="image" />
+
+            <h6 class="font-semibold text-xl md:text-2xl">Exclusive Interviews</h6>
+            <p class="text-left">
+              Get unprecedented access to industry titans, startup founders, and
+              tech visionaries. Our host secures exclusive conversations you
+              won't find anywhere else, diving deep into their journeys,
+              failures, and success strategies.
+            </p>
+          </article>
+
+          <article
+            class="xl:px-8 flex flex-col items-start col-span-2 bg-[#351165] rounded-4xl px-4 py-6 gap-4 lg:justify-center"
+          >
+            <img src="./assets/resource.png" alt="resource" />
+
+            <h6 class="font-semibold text-2xl">Rich Resources</h6>
+            <p class="text-left">
+              Access show notes, transcripts, and additional learning materials
+              for every episode.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="bg-[#1A0B2E] py-10 md:py-16 lg:py-20 xl:py-32 text-white lg:px-20 xl:px-60 px-6"
+      >
+        <h4
+          class="font-bold text-center mb-12 text-3xl lg:text-4xl xl:text-5xl"
+        >
+          Featured Episodes
+        </h4>
+
+        <div
+          class="container flex flex-col lg:flex-row gap-4 md:gap-8 lg:gap-4 md:px-10 lg:px-0"
+        >
+          <div
+            class="episode_card bg-[#250D44] rounded-2xl flex flex-col md:gap-4 lg:gap-0"
+          >
+            <div class="w-full h-[300px] xl:h-[300px]">
+              <iframe
+                width="100%"
+                height="100%"
+                class="rounded-t-2xl"
+                src="https://www.youtube.com/embed/HcOc7P5BMi4?si=f6IdM1ewoQIZJINB"
+                title="YouTube video player"
+                frameborder="1"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-2 lg:p-4 flex flex-col gap-2 lg:gap-3 flex-1">
+              <h4 class="font-bold text-xl lg:text-2xl flex-1">
+                The Future of AI in Everyday Life
+              </h4>
+              <p class="flex-1">
+                Exploring how artificial intelligence is transforming our daily
+                routines and what to expect in the next decade.
+              </p>
+              <p class="text-green-400">
+                <span><i class="fa-solid fa-clock"></i></span> 42 min
+              </p>
+            </div>
+          </div>
+          <div
+            class="episode_card bg-[#250D44] rounded-2xl flex-col flex md:gap-4 lg:gap-0"
+          >
+            <div class="w-full h-[300px]">
+              <iframe
+                width="100%"
+                height="100%"
+                class="rounded-t-2xl"
+                src="https://www.youtube.com/embed/rklidcZ-aLU?si=0rvYxaUnNsbWKGkk"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-2 lg:p-4 flex flex-col gap-2 lg:gap-3 flex-1">
+              <h4 class="font-bold text-xl lg:text-2xl">
+                Building Better Habits for Remote Work
+              </h4>
+              <p>
+                Practical strategies for staying productive and maintaining
+                work-life balance in a remote environment.
+              </p>
+              <p class="text-green-400">
+                <span><i class="fa-solid fa-clock"></i></span> 35 min
+              </p>
+            </div>
+          </div>
+          <div
+            class="episode_card bg-[#250D44] rounded-2xl flex flex-col md:gap-4 lg:gap-0"
+          >
+            <div class="w-full h-[300px]">
+              <iframe
+                width="100%"
+                height="100%"
+                class="rounded-t-2xl"
+                src="https://www.youtube.com/embed/BsDoLVMnmZs?si=w97e2_lNWAndyqH0"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="p-2 lg:p-4 flex flex-col gap-2 lg:gap-3 flex-1">
+              <h4 class="font-bold text-xl lg:text-2xl flex-1">
+                Career Growth in Tech: A Roadmap
+              </h4>
+              <p class="flex-1">
+                Expert advice on navigating your tech career from junior
+                developer to senior leadership roles.
+              </p>
+              <p class="text-green-400">
+                <span><i class="fa-solid fa-clock"></i></span> 51 min
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="bg-[#1A0B2E] text-white lg:px-20 xl:px-60 px-4 md:px-6 md:pb-16 lg:pb-20 xl:pb-32 pb-10"
+      >
+        <h4
+          class="font-bold text-center mb-12 text-3xl lg:text-4xl xl:text-5xl"
+        >
+          Meet the Host
+        </h4>
+        <div
+          class="flex bg-[#351165] flex-col lg:flex-row md:p-6 px-3 py-8 lg:p-10 justify-center items-center rounded-3xl gap-4 lg:gap-8"
+        >
+          <div class="w-40 h-40 lg:h-full lg:w-9/12 xl:w-5/12">
+            <img
+              width="100%"
+              height="100%"
+              class="rounded-full"
+              src="./assets/host.png"
+              alt="Alex Kumar"
+            />
+          </div>
+          <div
+            class="flex flex-col justify-center items-center lg:items-start gap-5"
+          >
+            <h6 class="font-bold text-xl md:text-2xl lg:text-4xl">Chan Badsha Bhuiyan</h6>
+
+            <p class="leading-6 text-center  lg:text-left">
+              Tech entrepreneur, productivity expert, and lifelong learner.
+              Badsha has been in the tech industry for over 10 years, working
+              with startups and Fortune 500 companies. Through TechWave, Alex
+              shares insights from industry leaders and practical advice for
+              anyone looking to grow in tech.
+            </p>
+            <ul class="flex justify-center items-center gap-2">
+              <li
+                class="border p-2 rounded-full flex justify-center items-center"
+              >
+                <a
+                  target="_blank"
+                  href="https://www.linkedin.com/in/chan-badsha2004/"
+                  ><img src="./assets/linkedin.png" alt="linkedin"
+                /></a>
+              </li>
+              <li
+                class="border p-2 rounded-full flex justify-center items-center"
+              >
+                <a target="_blank" href="https://x.com/home"
+                  ><img src="./assets/x.png" alt="twitter"
+                /></a>
+              </li>
+              <li
+                class="border p-2 rounded-full flex justify-center items-center"
+              >
+                <a target="_blank" href="https://www.instagram.com/#reactivated"
+                  ><img src="./assets/instagram.png" alt="instagram"
+                /></a>
+              </li>
+              <li
+                class="border p-2 rounded-full flex justify-center items-center"
+              >
+                <a target="_blank" href="https://www.youtube.com/"
+                  ><img src="./assets/youtube.png" alt="youtube"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="bg-[url(./assets/footer-bg.png)] bg-cover min-h-[250px] bg-center w-full lg:min-h-[412px] text-white py-10 md:py-16 lg:py-20 xl:py-32 flex text-center items-center justify-center flex-col gap-4 lg:gap-9"
+    >
+      <h1 class="text-5xl xl:text-9xl font-extrabold">
+        Tech<span
+          class="bg-[linear-gradient(47deg,rgba(247,233,63,1),rgba(251,9,180,1),rgba(145,0,248,1))] text-transparent bg-clip-text rgba(0, 0, 0, 1) rgba(255, 255, 255, 1)"
+          >Wave</span
+        >
+      </h1>
+      <ul
+        class="grid grid-cols-2 lg:flex gap-2 text-center lg:justify-around lg:w-xl"
+      >
+        <li class="flex gap-2 font-semibold">
+          <span><i class="fa-brands fa-spotify"></i> </span> Spotify
+        </li>
+        <li class="flex gap-2 font-semibold">
+          <span><i class="fa-solid fa-podcast"></i> </span>Apple Podcasts
+        </li>
+        <li class="flex gap-2 font-semibold">
+          <span><i class="fa-brands fa-youtube"></i> </span> YouTube
+        </li>
+        <li class="flex gap-2 font-semibold">
+          <span><i class="fa-brands fa-twitter"></i> </span> Twitter
+        </li>
+      </ul>
+      <p>© 2026 TechWave Podcast. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
